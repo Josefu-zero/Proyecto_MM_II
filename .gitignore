@@ -1,0 +1,13 @@
+# Ignorar archivos temporales de Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Ignorar entornos virtuales
+venv/
+ENV/
+env/
+outputs/
+.venv/
+.ENV/
+.env/
